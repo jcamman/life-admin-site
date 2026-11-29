@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Admin</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 40rem;
+         margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #1a1c20; background: #fafbfc; }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  a { color: #2463f6; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #5a5f6a; }
+</style>
+</head>
+<body>
+<h1>Life Admin</h1>
+<p>Life Admin is a private app for one household. It keeps track of household paperwork and chores:
+things to do, things waiting on someone else, and decisions to make.</p>
+<p>It is not a public service and is not offered to the general public. Only members of the household
+sign in, each with their own Google account.</p>
+<h2>How it works</h2>
+<ul>
+  <li>When you sign in, Life Admin asks Google for permission to see your email address, to create and
+      edit Google Sheets, and to connect to an outside service.</li>
+  <li>Your tasks are kept in Google Sheets in your own Google Drive. Life Admin has no database or
+      server of its own.</li>
+  <li>Text you capture is sent to Anthropic's Claude API, which turns it into tasks.</li>
+</ul>
+<p><a href="privacy.html">Privacy policy and terms of use</a></p>
+<footer>Life Admin · a personal household project</footer>
+</body>
+</html>
