@@ -15,7 +15,7 @@
 </head>
 <body>
 <h1>Privacy policy and terms of use</h1>
-<p>Last updated 11 December 2026.</p>
+<p>Last updated 11 December 2026 (Gmail added).</p>
 <p>Life Admin is a private app used by one household. This page explains what it does with your
 information. It is both the privacy policy and the terms of use.</p>
 
@@ -28,15 +28,25 @@ information. It is both the privacy policy and the terms of use.</p>
       (see below).</li>
   <li><strong>Files in Google Drive that Life Admin creates</strong>, so it can keep the photos and PDFs you
       capture in a private folder in your own Drive. It cannot see any other file in your Drive.</li>
+  <li><strong>Reading and labelling your Gmail, and managing its labels</strong>, so it can pick up the emails you
+      send to it: an email you label "Life Admin", an email you star (only if you switch that on), or mail you set up
+      to forward to your own address with a tag. It reads only those emails, then adds the label "Life Admin/Added" so
+      you can see it was picked up. It never sends, deletes or moves your mail.</li>
 </ul>
+<p>Once the Gmail permission is part of Life Admin, the app needs it to work at all: if you decline it, sign-in does
+not finish.</p>
 
 <h2>Where your information is kept</h2>
 <p>Your tasks are kept in Google Sheets in your own Google Drive. Life Admin has no database or server
 of its own. Your private spreadsheet is visible only to you, unless you share it yourself. Photos and PDFs you
-capture are kept in a private folder called "Life Admin originals" in your own Google Drive.</p>
+capture, and the PDF and picture attachments of emails it picks up, are kept in a private folder called
+"Life Admin originals" in your own Google Drive. The text of an email it picks up is kept in your private
+spreadsheet; the email itself stays in your Gmail.</p>
 
 <h2>What is sent to other services</h2>
-<p>Text, photos and PDFs you capture in the app are sent to Anthropic's Claude API, which turns them into tasks.
+<p>Text, photos and PDFs you capture in the app, and the emails you send to Life Admin (their text and up to three
+PDF or picture attachments), are sent to Anthropic's Claude API, which turns them into tasks. With an email, the
+titles of your open tasks are sent too, so it can tell whether the email is about one of them.
 Photos are made smaller on your phone first, and the location and camera details are removed.
 Anthropic processes it under its own terms and
 <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. Nothing else is sent anywhere.</p>
